@@ -1,6 +1,6 @@
 # Habiba Mahmoud
 
-### CS student · ML & Data Science
+### IS student · ML & Data Science
 
 I turn data into working systems — training and evaluating models, cleaning messy
 bilingual (English/Arabic) text, and shipping the results behind small apps that
